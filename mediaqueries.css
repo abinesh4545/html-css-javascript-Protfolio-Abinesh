@@ -1,0 +1,233 @@
+/* ========================================
+   TABLET (max 1024px)
+   ======================================== */
+@media screen and (max-width: 1024px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-container {
+        gap: 3rem;
+    }
+
+    .section_pic-container {
+        width: 380px;
+        height: 380px;
+    }
+
+    .profile-img     { width: 280px; height: 280px; }
+    .image-border    { width: 314px; height: 314px; }
+
+    .section_pic-container::before { width: 360px; height: 360px; }
+    .section_pic-container::after  { width: 345px; height: 345px; }
+}
+
+/* ========================================
+   TABLET (max 768px)
+   ======================================== */
+@media screen and (max-width: 768px) {
+
+    /* Nav */
+    #desktop-nav { display: none; }
+
+    #smart {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        background: rgba(255,255,255,0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: var(--shadow-md);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+    }
+
+    /* Hero */
+    .profile-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+
+    .section_pic-container {
+        width: 300px;
+        height: 300px;
+        margin: 0 auto;
+    }
+
+    .profile-img     { width: 230px; height: 230px; }
+    .image-border    { width: 258px; height: 258px; }
+    .section_pic-container::before { width: 290px; height: 290px; }
+    .section_pic-container::after  { width: 276px; height: 276px; }
+
+    @keyframes orbitGlow {
+        from { transform: rotate(0deg) translateX(144px); }
+        to   { transform: rotate(360deg) translateX(144px); }
+    }
+
+    .gradient-text   { font-size: 2.4rem; }
+    .section__text__p2 { font-size: 1.2rem; }
+
+    /* About */
+    .section-container { grid-template-columns: 1fr; gap: 2rem; }
+    .about-cards       { grid-template-columns: 1fr; }
+
+    /* Skills */
+    #Skill { padding: 4rem 4%; }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .category-header { padding: 0.9rem 1rem; }
+    .skill-sub-title { font-size: 0.75rem; }
+    .skill-icon-group { font-size: 1.1rem; }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.35rem;
+        padding: 0.8rem;
+    }
+
+    .skill-item { padding: 0.45rem 0.6rem; }
+    .skill-content h4 { font-size: 0.76rem; }
+
+    /* Projects — stack vertically on tablet */
+    .projects-container {
+        flex-direction: column;
+        overflow-x: visible;
+        align-items: center;
+        padding: 0.5rem 0 1rem;
+        scroll-snap-type: none;
+    }
+
+    .project-card {
+        min-width: unset;
+        max-width: 100%;
+        width: 100%;
+        scroll-snap-align: unset;
+    }
+
+    /* Contact */
+    .contact-info-upper-container { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   MOBILE (max 520px)
+   ======================================== */
+@media screen and (max-width: 520px) {
+    body { font-size: 14px; }
+
+    section { margin: 1rem; border-radius: 15px; }
+
+    /* Nav */
+    .logo-name { display: none; }
+
+    /* Hero */
+    #profile { padding: 6rem 4% 3rem; }
+
+    .section_pic-container {
+        width: 260px;
+        height: 260px;
+    }
+
+    .profile-img     { width: 196px; height: 196px; }
+    .image-border    { width: 220px; height: 220px; }
+    .section_pic-container::before { width: 250px; height: 250px; }
+    .section_pic-container::after  { width: 238px; height: 238px; }
+
+    .shape-1 { width: 38px; height: 38px; }
+    .shape-2 { width: 26px; height: 26px; }
+    .shape-3 { width: 32px; height: 32px; }
+
+    @keyframes orbitGlow {
+        from { transform: rotate(0deg) translateX(124px); }
+        to   { transform: rotate(360deg) translateX(124px); }
+    }
+
+    .gradient-text { font-size: 2rem; }
+    .section__text__p2 { font-size: 1.05rem; }
+    .section-header .title { font-size: 1.8rem; }
+
+    /* Buttons */
+    .btn-container { flex-direction: column; align-items: center; }
+    .btn { width: 100%; max-width: 260px; justify-content: center; }
+
+    /* Skills — single column */
+    .skills-container {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Disable lift animation on mobile tap */
+    .skill-category:hover { transform: none; }
+    .skill-item:hover     { transform: none; }
+
+    /* Projects */
+    .project-card { border-radius: 12px; }
+    .project-image { height: 180px; }
+    .project-content { padding: 1rem; }
+    .project-title { font-size: 1rem; }
+    .project-links { flex-wrap: wrap; }
+    .project-link { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+
+    /* Footer */
+    .footer-links { flex-direction: column; gap: 0.8rem; }
+
+    /* Floating shapes — simplify on small screens */
+    .floating-shapes { display: none; }
+
+    /* Scroll button */
+    .scroll-top { width: 42px; height: 42px; bottom: 1rem; right: 1rem; }
+}
+
+/* ========================================
+   SMALL MOBILE (max 360px)
+   ======================================== */
+@media screen and (max-width: 360px) {
+    .gradient-text { font-size: 1.65rem; }
+
+    .section_pic-container { width: 220px; height: 220px; }
+    .profile-img  { width: 166px; height: 166px; }
+    .image-border { width: 186px; height: 186px; }
+    .section_pic-container::before { width: 210px; height: 210px; }
+    .section_pic-container::after  { width: 200px; height: 200px; }
+
+    @keyframes orbitGlow {
+        from { transform: rotate(0deg) translateX(104px); }
+        to   { transform: rotate(360deg) translateX(104px); }
+    }
+
+    .skills-grid { grid-template-columns: 1fr; }
+
+    .btn { padding: 0.8rem 1.5rem; font-size: 0.9rem; }
+}
+
+/* ========================================
+   LARGE DESKTOP (1440px+)
+   ======================================== */
+@media screen and (min-width: 1440px) {
+    section { max-width: 1600px; }
+
+    .profile-container,
+    .section-container { max-width: 1400px; margin: 0 auto; }
+
+    .skills-container { max-width: 1400px; }
+}
+
+/* ========================================
+   PRINT
+   ======================================== */
+@media print {
+    #smart, #desktop-nav, .scroll-top,
+    .btn-container, #social-container { display:none !important; }
+    body { background:white; }
+    section { box-shadow:none; page-break-inside:avoid; }
+}
